@@ -1,0 +1,170 @@
+{
+ "lessons": [
+  {
+   "id": "xm-day-1",
+   "title": "小明的一天 EP.1：早上",
+   "series": "小明的一天",
+   "seriesSub": "Xiaoming's Day",
+   "ep": 1,
+   "level": 0,
+   "category": "learning",
+   "channel": "自編課文",
+   "sentences": [
+    { "zh": "早安！", "en": "Good morning!", "th": "อรุณสวัสดิ์!" },
+    { "zh": "我叫小明。", "en": "My name is Xiaoming.", "th": "ฉันชื่อเสี่ยวหมิง" },
+    { "zh": "我今年十歲。", "en": "I'm ten years old this year.", "th": "ปีนี้ฉันอายุสิบขวบ" },
+    { "zh": "我每天七點起床。", "en": "I get up at seven every day.", "th": "ฉันตื่นนอนตอนเจ็ดโมงทุกวัน" },
+    { "zh": "我先刷牙，再洗臉。", "en": "First I brush my teeth, then I wash my face.", "th": "ฉันแปรงฟันก่อน แล้วค่อยล้างหน้า" },
+    { "zh": "媽媽做了早餐。", "en": "Mom made breakfast.", "th": "แม่ทำอาหารเช้า" },
+    { "zh": "我喜歡吃麵包，也喜歡喝牛奶。", "en": "I like eating bread, and I also like drinking milk.", "th": "ฉันชอบกินขนมปัง และชอบดื่มนมด้วย" },
+    { "zh": "七點半，我跟爸爸說再見。", "en": "At seven thirty, I say goodbye to Dad.", "th": "เจ็ดโมงครึ่ง ฉันบอกลาพ่อ" },
+    { "zh": "我走路去學校。", "en": "I walk to school.", "th": "ฉันเดินไปโรงเรียน" }
+   ]
+  },
+  {
+   "id": "xm-day-2",
+   "title": "小明的一天 EP.2：在學校",
+   "series": "小明的一天",
+   "seriesSub": "Xiaoming's Day",
+   "ep": 2,
+   "level": 0,
+   "category": "learning",
+   "channel": "自編課文",
+   "sentences": [
+    { "zh": "老師早！", "en": "Good morning, teacher!", "th": "สวัสดีตอนเช้าครับคุณครู!" },
+    { "zh": "今天第一節課是中文課。", "en": "Today's first class is Chinese.", "th": "วันนี้คาบแรกเป็นวิชาภาษาจีน" },
+    { "zh": "老師教我們寫「家」這個字。", "en": "The teacher teaches us to write the character 家 (home).", "th": "คุณครูสอนเราเขียนตัวอักษร 家 (บ้าน)" },
+    { "zh": "我的好朋友叫大華。", "en": "My good friend is called Dahua.", "th": "เพื่อนสนิทของฉันชื่อต้าหัว" },
+    { "zh": "下課的時候，我們一起去打球。", "en": "During the break, we go play ball together.", "th": "ตอนพักเบรก เราไปเล่นบอลด้วยกัน" },
+    { "zh": "中午我們在學校吃午餐。", "en": "At noon we eat lunch at school.", "th": "ตอนเที่ยงเรากินข้าวกลางวันที่โรงเรียน" },
+    { "zh": "今天的午餐有雞肉和青菜。", "en": "Today's lunch has chicken and vegetables.", "th": "อาหารกลางวันวันนี้มีไก่กับผัก" },
+    { "zh": "下午四點放學。", "en": "School ends at four in the afternoon.", "th": "โรงเรียนเลิกตอนสี่โมงเย็น" }
+   ]
+  },
+  {
+   "id": "xm-day-3",
+   "title": "小明的一天 EP.3：晚上",
+   "series": "小明的一天",
+   "seriesSub": "Xiaoming's Day",
+   "ep": 3,
+   "level": 0,
+   "category": "learning",
+   "channel": "自編課文",
+   "sentences": [
+    { "zh": "回家以後，我先寫功課。", "en": "After I get home, I do my homework first.", "th": "พอกลับถึงบ้าน ฉันทำการบ้านก่อน" },
+    { "zh": "姐姐在房間裡彈鋼琴。", "en": "My older sister is playing the piano in her room.", "th": "พี่สาวกำลังเล่นเปียโนอยู่ในห้อง" },
+    { "zh": "晚上六點，我們全家一起吃晚飯。", "en": "At six in the evening, our whole family eats dinner together.", "th": "หกโมงเย็น ทั้งครอบครัวกินข้าวเย็นด้วยกัน" },
+    { "zh": "爸爸問我：「今天開心嗎？」", "en": "Dad asks me, \"Were you happy today?\"", "th": "พ่อถามฉันว่า \"วันนี้สนุกไหม\"" },
+    { "zh": "我說：「很開心！」", "en": "I say, \"Very happy!\"", "th": "ฉันตอบว่า \"สนุกมาก!\"" },
+    { "zh": "九點了，我該睡覺了。", "en": "It's nine o'clock; I should go to bed.", "th": "สามทุ่มแล้ว ฉันควรเข้านอนแล้ว" },
+    { "zh": "晚安！", "en": "Good night!", "th": "ราตรีสวัสดิ์!" }
+   ]
+  },
+  {
+   "id": "intro-yourself",
+   "title": "自我介紹",
+   "series": "生活對話",
+   "seriesSub": "Everyday Conversations",
+   "level": 0,
+   "category": "daily",
+   "channel": "自編對話",
+   "sentences": [
+    { "zh": "你好，你叫什麼名字？", "en": "Hello, what's your name?", "th": "สวัสดี คุณชื่ออะไร" },
+    { "zh": "我叫林美美。你呢？", "en": "My name is Lin Meimei. And you?", "th": "ฉันชื่อหลินเหม่ยเหม่ย แล้วคุณล่ะ" },
+    { "zh": "我叫阿南，我是泰國人。", "en": "I'm Anan. I'm Thai.", "th": "ฉันชื่ออนันต์ ฉันเป็นคนไทย" },
+    { "zh": "很高興認識你！", "en": "Nice to meet you!", "th": "ยินดีที่ได้รู้จัก!" },
+    { "zh": "你會說中文嗎？", "en": "Can you speak Chinese?", "th": "คุณพูดภาษาจีนได้ไหม" },
+    { "zh": "會一點點，我在學中文。", "en": "A little. I'm learning Chinese.", "th": "ได้นิดหน่อย ฉันกำลังเรียนภาษาจีน" },
+    { "zh": "你的中文說得很好！", "en": "You speak Chinese very well!", "th": "คุณพูดภาษาจีนเก่งมาก!" },
+    { "zh": "謝謝！我們加個好友吧。", "en": "Thanks! Let's add each other as friends.", "th": "ขอบคุณ! เราแอดเพื่อนกันเถอะ" }
+   ]
+  },
+  {
+   "id": "coffee-shop",
+   "title": "在咖啡店點飲料",
+   "series": "生活對話",
+   "seriesSub": "Everyday Conversations",
+   "level": 1,
+   "category": "daily",
+   "channel": "自編對話",
+   "glossary": {
+    "請客": { "en": "to treat (someone); to pay for others", "th": "เลี้ยง (ออกเงินให้)" },
+    "珍珠奶茶": { "en": "bubble tea", "th": "ชานมไข่มุก" },
+    "半糖": { "en": "half sugar", "th": "หวานครึ่งหนึ่ง" },
+    "去冰": { "en": "no ice", "th": "ไม่ใส่น้ำแข็ง" }
+   },
+   "sentences": [
+    { "zh": "歡迎光臨！請問要喝什麼？", "en": "Welcome! What would you like to drink?", "th": "ยินดีต้อนรับ! รับเครื่องดื่มอะไรดีคะ" },
+    { "zh": "你今天想喝什麼？我請客！", "en": "What would you like to drink today? My treat!", "th": "วันนี้อยากดื่มอะไร ฉันเลี้ยงเอง!" },
+    { "zh": "我要一杯熱拿鐵。", "en": "I'd like a hot latte.", "th": "ขอลาเต้ร้อนหนึ่งแก้ว" },
+    { "zh": "我想喝珍珠奶茶，半糖去冰。", "en": "I'd like bubble tea, half sugar, no ice.", "th": "ฉันอยากดื่มชานมไข่มุก หวานครึ่งหนึ่ง ไม่ใส่น้ำแข็ง" },
+    { "zh": "請問要大杯還是中杯？", "en": "Large or medium?", "th": "รับแก้วใหญ่หรือแก้วกลางคะ" },
+    { "zh": "大杯，謝謝。", "en": "Large, thanks.", "th": "แก้วใหญ่ ขอบคุณค่ะ" },
+    { "zh": "內用還是外帶？", "en": "For here or to go?", "th": "ทานที่นี่หรือกลับบ้านคะ" },
+    { "zh": "外帶。一共多少錢？", "en": "To go. How much is it altogether?", "th": "กลับบ้าน ทั้งหมดเท่าไหร่คะ" },
+    { "zh": "一共一百五十塊。", "en": "That's 150 dollars in total.", "th": "ทั้งหมดหนึ่งร้อยห้าสิบเหรียญ" },
+    { "zh": "可以用手機付錢嗎？", "en": "Can I pay with my phone?", "th": "จ่ายด้วยมือถือได้ไหมคะ" },
+    { "zh": "可以，請掃這裡。", "en": "Yes, please scan here.", "th": "ได้ค่ะ สแกนตรงนี้เลยค่ะ" }
+   ]
+  },
+  {
+   "id": "ask-directions",
+   "title": "問路：捷運站怎麼走？",
+   "series": "生活對話",
+   "seriesSub": "Everyday Conversations",
+   "level": 1,
+   "category": "daily",
+   "channel": "自編對話",
+   "glossary": {
+    "捷運": { "en": "MRT; metro (Taiwan)", "th": "รถไฟฟ้า MRT" },
+    "紅綠燈": { "en": "traffic light", "th": "ไฟจราจร" }
+   },
+   "sentences": [
+    { "zh": "不好意思，請問捷運站怎麼走？", "en": "Excuse me, how do I get to the MRT station?", "th": "ขอโทษนะคะ ไปสถานีรถไฟฟ้าทางไหนคะ" },
+    { "zh": "一直往前走，到紅綠燈右轉。", "en": "Go straight, and turn right at the traffic light.", "th": "เดินตรงไปเรื่อยๆ ถึงไฟแดงแล้วเลี้ยวขวา" },
+    { "zh": "走路大概要多久？", "en": "About how long is it on foot?", "th": "เดินไปประมาณกี่นาทีคะ" },
+    { "zh": "差不多五分鐘。", "en": "About five minutes.", "th": "ประมาณห้านาที" },
+    { "zh": "捷運站旁邊有一家便利商店。", "en": "There's a convenience store next to the MRT station.", "th": "ข้างสถานีรถไฟฟ้ามีร้านสะดวกซื้ออยู่ร้านหนึ่ง" },
+    { "zh": "如果迷路了，可以再問別人。", "en": "If you get lost, you can ask someone else.", "th": "ถ้าหลงทาง ก็ถามคนอื่นได้อีก" },
+    { "zh": "太好了，謝謝你！", "en": "Great, thank you!", "th": "ดีจังเลย ขอบคุณนะคะ!" },
+    { "zh": "不客氣，慢走！", "en": "You're welcome, take care!", "th": "ไม่เป็นไรค่ะ เดินทางปลอดภัยนะคะ!" }
+   ]
+  },
+  {
+   "id": "weekend-plans",
+   "title": "週末要做什麼？",
+   "series": "生活對話",
+   "seriesSub": "Everyday Conversations",
+   "level": 2,
+   "category": "daily",
+   "channel": "自編對話",
+   "sentences": [
+    { "zh": "這個週末你有什麼打算？", "en": "What are your plans this weekend?", "th": "สุดสัปดาห์นี้คุณมีแผนจะทำอะไร" },
+    { "zh": "我本來想去爬山，可是聽說會下雨。", "en": "I was going to go hiking, but I heard it'll rain.", "th": "ตอนแรกฉันอยากไปปีนเขา แต่ได้ยินว่าฝนจะตก" },
+    { "zh": "那要不要一起去看電影？", "en": "Then how about going to a movie together?", "th": "งั้นไปดูหนังด้วยกันไหม" },
+    { "zh": "好啊！最近有什麼好看的電影？", "en": "Sure! Are there any good movies lately?", "th": "ได้เลย! ช่วงนี้มีหนังอะไรน่าดูบ้าง" },
+    { "zh": "有一部動畫片，大家都說很感人。", "en": "There's an animated film everyone says is really touching.", "th": "มีหนังแอนิเมชันเรื่องหนึ่ง ทุกคนบอกว่าซึ้งมาก" },
+    { "zh": "我們看完電影以後，順便去吃火鍋吧。", "en": "After the movie, let's go have hot pot too.", "th": "ดูหนังเสร็จแล้ว ไปกินหม้อไฟกันต่อเลยนะ" },
+    { "zh": "沒問題，我先上網訂位。", "en": "No problem, I'll book a table online first.", "th": "ไม่มีปัญหา เดี๋ยวฉันจองโต๊ะออนไลน์ก่อน" },
+    { "zh": "那我們星期六下午兩點在電影院門口見。", "en": "Then let's meet at the cinema entrance at 2 p.m. on Saturday.", "th": "งั้นเจอกันหน้าโรงหนังวันเสาร์บ่ายสองโมงนะ" }
+   ]
+  },
+  {
+   "id": "learning-tips",
+   "title": "學中文的三個小方法",
+   "level": 3,
+   "category": "learning",
+   "channel": "中文學習短講",
+   "sentences": [
+    { "zh": "很多人覺得中文很難，其實只要方法對，就能慢慢進步。", "en": "Many people think Chinese is hard, but with the right method you can steadily improve.", "th": "หลายคนคิดว่าภาษาจีนยาก ที่จริงถ้าใช้วิธีที่ถูก ก็จะค่อยๆ เก่งขึ้นได้" },
+    { "zh": "第一，每天花十分鐘跟讀，比一個星期讀一次更有效。", "en": "First, shadowing ten minutes a day works better than studying once a week.", "th": "ข้อแรก พูดตามวันละสิบนาที ได้ผลกว่าเรียนสัปดาห์ละครั้ง" },
+    { "zh": "跟讀的時候，不只要模仿聲調，也要注意停頓和語氣。", "en": "When shadowing, imitate not only the tones but also the pauses and intonation.", "th": "ตอนพูดตาม ไม่ใช่แค่เลียนแบบวรรณยุกต์ แต่ต้องสังเกตจังหวะหยุดและน้ำเสียงด้วย" },
+    { "zh": "第二，把自己的聲音錄下來，跟原音比較看看。", "en": "Second, record your own voice and compare it with the original.", "th": "ข้อสอง อัดเสียงตัวเองไว้ แล้วลองเทียบกับเสียงต้นฉบับ" },
+    { "zh": "一開始可能會不好意思，但是這樣最容易發現問題。", "en": "It may feel awkward at first, but it's the easiest way to spot problems.", "th": "ตอนแรกอาจจะเขิน แต่วิธีนี้ทำให้เห็นจุดที่ต้องแก้ได้ง่ายที่สุด" },
+    { "zh": "第三，遇到喜歡的詞，就馬上收藏起來，隔幾天再複習。", "en": "Third, when you meet a word you like, save it right away and review it a few days later.", "th": "ข้อสาม เจอคำที่ชอบก็บันทึกไว้ทันที แล้วกลับมาทบทวนอีกครั้งในอีกไม่กี่วัน" },
+    { "zh": "學語言就像跑馬拉松，重要的不是速度，而是不要停下來。", "en": "Learning a language is like running a marathon: what matters isn't speed, but not stopping.", "th": "การเรียนภาษาก็เหมือนวิ่งมาราธอน สิ่งสำคัญไม่ใช่ความเร็ว แต่คือการไม่หยุด" },
+    { "zh": "祝你學習愉快，我們下次見！", "en": "Happy learning, see you next time!", "th": "ขอให้สนุกกับการเรียน แล้วพบกันใหม่!" }
+   ]
+  }
+ ]
+}

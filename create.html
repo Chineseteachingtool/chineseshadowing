@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>做一課｜中文跟讀 Chinese Shadowing</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="hdr"></header>
+<main class="wrap" style="max-width:1000px">
+  <h1 style="margin:22px 0 4px">做一課跟讀 <small class="muted" style="font-size:16px;font-weight:400">Make a shadowing lesson</small></h1>
+  <p class="muted" style="margin-top:0">貼上 YouTube 連結和字幕（或只貼句子用語音朗讀），網站會自動斷詞、標拼音。做好的課先存在這台裝置；想放上公開課程，就下載 <code>lessons.json</code> 上傳到 GitHub。</p>
+  <div class="steps"><span><b>1</b>選影片</span><span><b>2</b>貼字幕</span><span><b>3</b>檢查句子和時間</span><span><b>4</b>存檔、開始練習</span></div>
+
+  <section class="box">
+    <h2><span class="n">1</span>選影片</h2>
+    <div class="seg" id="srcSeg"><button data-v="yt" class="on">YouTube 影片</button><button data-v="tts">沒有影片（用語音朗讀）</button></div>
+    <div id="ytBox">
+      <div class="field"><label for="ytUrl">YouTube 網址</label><input class="inp" id="ytUrl" placeholder="https://www.youtube.com/watch?v=…"><small id="ytMsg">建議選有中文字幕的影片，例如官方頻道上傳的劇集、新聞、兒童節目或歌曲 MV。</small></div>
+      <div class="player hidden" id="player" style="max-width:640px"></div>
+    </div>
+    <div id="ttsBox" class="hidden"><p class="note">沒有影片時，網站會用瀏覽器內建的中文語音朗讀每一句。適合課文、對話和自己寫的句子。</p></div>
+  </section>
+
+  <section class="box">
+    <h2><span class="n">2</span>貼字幕／句子</h2>
+    <p class="muted" style="margin-top:0">支援三種格式，網站會自動判斷。每行中文後面可以用 <code>|</code> 加翻譯：<code>中文 | English | ไทย</code></p>
+    <details class="note" style="margin-bottom:10px"><summary><b>格式範例和怎麼拿到 YouTube 字幕</b></summary>
+      <p><b>A. SRT 字幕檔</b>（可以直接上傳 .srt / .vtt）</p>
+<pre class="code">1
+00:00:01,200 --> 00:00:03,500
+你好，我叫小明。 | Hi, I'm Xiaoming. | สวัสดี ฉันชื่อเสี่ยวหมิง</pre>
+      <p><b>B. YouTube 轉錄稿</b>：在 YouTube 影片下方說明欄按「…更多」→「顯示轉錄稿」，把整個轉錄稿選起來複製貼上（一行時間、一行文字）。</p>
+<pre class="code">0:01
+你好，我叫小明。
+0:04
+很高興認識你。</pre>
+      <p><b>C. 一行一句、沒有時間</b>：沒有影片時直接用；有影片時，到第 3 步用「邊看邊按」對時間。</p>
+<pre class="code">你好，我叫小明。 | Hi, I'm Xiaoming.
+很高興認識你。 | Nice to meet you.</pre>
+    </details>
+    <textarea class="inp" id="raw" placeholder="把字幕、轉錄稿或句子貼在這裡…"></textarea>
+    <div class="row2" style="justify-content:flex-start">
+      <label class="btn sm">📄 上傳 .srt / .vtt / .txt<input type="file" id="fileIn" accept=".srt,.vtt,.txt,text/plain" hidden></label>
+      <label class="btn sm"><input type="checkbox" id="splitChk"> 把長段落用 。！？ 切成句子</label>
+      <button class="btn pri sm" id="parseBtn">→ 轉成句子表</button>
+      <span id="parseMsg" class="muted"></span>
+    </div>
+  </section>
+
+  <section class="box">
+    <h2><span class="n">3</span>檢查句子和時間</h2>
+    <div id="syncBox" class="note hidden" style="margin-bottom:10px">
+      <b>邊看邊按對時間：</b>按「開始對時間」後影片會從頭播，每聽到<strong>下一句開始</strong>就按一下 <kbd>空白鍵</kbd> 或「這句開始了」。
+      <div class="row2" style="justify-content:flex-start">
+        <button class="btn sm pri" id="syncStart">▶ 開始對時間</button>
+        <button class="btn sm" id="syncTap">⬇ 這句開始了（空白鍵）</button>
+        <button class="btn sm" id="syncStop">■ 停止</button>
+        <span>整體時間：</span>
+        <button class="btn sm" data-off="-2">−2 秒</button><button class="btn sm" data-off="-0.5">−0.5</button><button class="btn sm" data-off="0.5">+0.5</button><button class="btn sm" data-off="2">+2 秒</button>
+      </div>
+    </div>
+    <div style="overflow:auto"><table class="ed" id="ed"><thead><tr><th>#</th><th class="tcol">開始</th><th class="tcol">結束</th><th>中文</th><th>English</th><th>ไทย</th><th></th></tr></thead><tbody></tbody></table></div>
+    <div class="row2" style="justify-content:flex-start"><button class="btn sm" id="addRow">＋ 加一句</button><span class="muted" id="edMsg"></span></div>
+  </section>
+
+  <section class="box">
+    <h2><span class="n">4</span>課程資料、存檔</h2>
+    <div class="cols">
+      <div class="field"><label>課程標題 *</label><input class="inp" id="mTitle" placeholder="例：在咖啡店點飲料"></div>
+      <div class="field"><label>系列／劇名（同系列的課會收在一起）</label><input class="inp" id="mSeries" placeholder="例：小明的一天"></div>
+      <div class="field"><label>系列副標（選填）</label><input class="inp" id="mSeriesSub" placeholder="例：Xiaoming's Day"></div>
+      <div class="field"><label>集數 EP（選填）</label><input class="inp" id="mEp" type="number" min="1"></div>
+      <div class="field"><label>第幾段（選填）</label><input class="inp" id="mPart" type="number" min="1"></div>
+      <div class="field"><label>頻道／來源</label><input class="inp" id="mChannel" placeholder="例：公視、自編課文"></div>
+      <div class="field"><label>程度</label><select class="inp" id="mLevel"><option value="0">入門</option><option value="1">初級</option><option value="2">中級</option><option value="3">高級</option></select></div>
+      <div class="field"><label>類型</label><select class="inp" id="mCat"><option value="daily">生活對話</option><option value="learning">中文學習</option><option value="drama">影集</option><option value="song">歌曲</option><option value="podcast">Podcast</option></select></div>
+    </div>
+    <div class="row2" style="justify-content:flex-start">
+      <button class="btn pri" id="saveBtn">💾 存起來並開始練習</button>
+      <button class="btn" id="dlFull">⬇ 下載完整 lessons.json（公開課程＋這課）</button>
+      <button class="btn" id="dlOne">⬇ 只下載這課 .json</button>
+      <label class="btn">📂 匯入課程 .json<input type="file" id="impIn" accept=".json,application/json" hidden></label>
+      <span id="saveMsg"></span>
+    </div>
+    <p class="note"><b>放上公開課程：</b>按「下載完整 lessons.json」，到 GitHub 專案的 <code>data/</code> 資料夾，用這個檔案取代原本的 <code>lessons.json</code>（Add file → Upload files），Commit 之後一兩分鐘網站就會更新。</p>
+  </section>
+</main>
+<footer id="ftr"></footer>
+<script src="js/vendor/pinyin-pro.js"></script>
+<script src="js/common.js"></script>
+<script src="js/create.js"></script>
+</body>
+</html>

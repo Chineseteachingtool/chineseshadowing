@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>跟讀｜中文跟讀 Chinese Shadowing</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="hdr"></header>
+
+<main class="wrap">
+  <div class="lesson-top">
+    <div>
+      <a href="index.html" class="muted" data-i="back_all"></a>
+      <h1 id="title"></h1>
+      <div class="info" id="info"></div>
+    </div>
+    <div class="tools">
+      <button class="btn sm" id="helpBtn" data-i="help"></button>
+      <div class="seg" id="layoutSeg">
+        <button data-l="std" data-i="layout_std"></button><button data-l="list" data-i="layout_list"></button><button data-l="video" data-i="layout_video"></button>
+      </div>
+      <button class="btn sm" id="exportBtn" data-i="export_notes"></button>
+      <button class="btn sm" id="shareBtn" data-i="share"></button>
+      <a class="btn sm hidden" id="editBtn" data-i="edit_lesson"></a>
+      <button class="btn sm hidden" id="delBtn" data-i="del_lesson"></button>
+    </div>
+  </div>
+
+  <div class="empty hidden" id="nf" data-i="not_found"></div>
+
+  <div class="stage" id="stage">
+    <div class="maincol" id="mainCol">
+      <div class="player" id="player"></div>
+
+      <div class="cur" id="cur">
+        <div class="line" id="line"></div>
+        <div class="tr" id="tr"></div>
+        <div class="turnbox" id="turnbox"><b id="turnTxt"></b><div class="tbar"><i id="turnBar"></i></div><button class="btn pri sm" id="doneBtn" data-i="done_speak"></button></div>
+        <div class="status"><span id="pos"></span><span id="rep"></span><span id="phase" data-i="press_play"></span></div>
+
+        <div class="controls">
+          <button class="ctl" id="bPrev" data-i-title="prev">⏮</button>
+          <button class="ctl" id="bReplay" data-i-title="replay">↺</button>
+          <button class="ctl big" id="bPlay" data-i-title="play">▶</button>
+          <button class="ctl" id="bNext" data-i-title="next">⏭</button>
+          <button class="ctl" id="bFs" data-i-title="fullscreen">⛶</button>
+        </div>
+        <div class="row2">
+          <div class="seg" id="modeSeg"><button data-m="each" data-i="mode_each"></button><button data-m="cont" data-i="mode_cont"></button></div>
+          <button class="btn sm" id="bStar">☆</button>
+          <button class="btn sm" id="bRec" data-i="rec"></button>
+          <button class="btn sm" id="bMine" data-i="my_rec" disabled></button>
+          <button class="btn sm" id="bCmp" data-i="compare" disabled></button>
+        </div>
+        <div class="row2">
+          <label class="btn sm"><input type="checkbox" id="pyChk" checked> <span data-i="show_py"></span></label>
+          <div class="seg" id="trSeg"><button data-t="en" data-i="tr_en"></button><button data-t="th" data-i="tr_th"></button><button data-t="off" data-i="tr_off"></button></div>
+          <button class="btn sm" id="bScr" data-i="scramble"></button>
+          <button class="btn sm" id="bSet" data-i="settings"></button>
+        </div>
+      </div>
+
+      <div class="panel hidden" id="scrPanel">
+        <h4><span data-i="scramble"></span><span class="scr-msg" id="scrMsg"></span></h4>
+        <div class="scr-ans" id="scrAns"></div>
+        <div class="scr-pool" id="scrPool"></div>
+        <div class="row2" style="justify-content:flex-start"><button class="btn sm" id="scrReset" data-i="scramble_clear"></button><button class="btn sm" id="scrShow" data-i="scramble_ans"></button><button class="btn sm soft" id="scrNext">→</button></div>
+      </div>
+
+      <div class="panel hidden" id="setPanel">
+        <h4 data-i="settings"></h4>
+        <div class="setrow"><span data-i="speed"></span><div class="seg" id="spdSeg"><button data-v="0.5">0.5</button><button data-v="0.75">0.75</button><button data-v="1">1</button><button data-v="1.25">1.25</button></div></div>
+        <div class="setrow"><span data-i="repeat"></span><div class="seg" id="repSeg"><button data-v="1">1</button><button data-v="2">2</button><button data-v="3">3</button><button data-v="5">5</button><button data-v="0">∞</button></div></div>
+        <div class="setrow"><span data-i="wait"></span><div class="seg" id="waitSeg"><button data-v="0">✕</button><button data-v="1">1×</button><button data-v="1.5">1.5×</button><button data-v="2">2×</button><button data-v="3">3×</button></div></div>
+        <div class="setrow"><span data-i="after"></span><div class="seg" id="afterSeg"><button data-v="next" data-i="after_next"></button><button data-v="stop" data-i="after_stop"></button></div></div>
+        <div class="setrow"><span data-i="loop_all"></span><div class="seg" id="loopSeg"><button data-v="1" data-i="on"></button><button data-v="0" data-i="off"></button></div></div>
+        <div class="setrow"><span>A–B</span><button class="btn sm" id="bA" data-i="set_a"></button><button class="btn sm" id="bB" data-i="set_b"></button><button class="btn sm" id="bAB" data-i="clear_loop"></button><span class="muted" id="abTxt" style="width:auto"></span></div>
+        <div class="setrow" id="voiceRow"><span>🔊 Voice</span><select class="inp" id="voiceSel" style="max-width:280px"></select></div>
+      </div>
+    </div>
+
+    <aside class="side">
+      <div class="list-h">
+        <div class="seg" id="listSeg"><button data-v="all"><span data-i="all"></span> <span id="cntAll"></span></button><button data-v="star"><span data-i="fav"></span> <span id="cntStar"></span></button></div>
+        <span class="prog" id="prog"></span>
+      </div>
+      <div class="list" id="list"></div>
+      <div class="panel hidden" id="donePanel"><b data-i="lesson_done"></b><div class="row2" style="justify-content:flex-start"><button class="btn pri sm" id="againBtn" data-i="again"></button></div></div>
+    </aside>
+  </div>
+</main>
+
+<footer id="ftr"></footer>
+<script src="js/vendor/pinyin-pro.js"></script>
+<script src="js/common.js"></script>
+<script src="js/lesson.js"></script>
+</body>
+</html>

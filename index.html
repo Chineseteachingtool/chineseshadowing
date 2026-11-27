@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文跟讀｜Chinese Shadowing — 跟著影片一句一句說中文</title>
+<meta name="description" content="用影片和對話練習中文 shadowing：一次播一句、停下來換你說、看拼音、點詞查意思、收藏生字。">
+<meta property="og:title" content="中文跟讀｜Chinese Shadowing">
+<meta property="og:description" content="跟著影片，一句一句開口說中文。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="hdr"></header>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="kicker" data-i="hero_kicker"></div>
+      <h1><span data-i="hero_h1a"></span><br><em data-i="hero_h1b"></em></h1>
+      <p data-i="hero_p"></p>
+      <div class="actions">
+        <a class="btn pri lg" href="#lessons" data-i="start"></a>
+        <a class="btn lg" href="create.html" data-i="make_own"></a>
+      </div>
+    </div>
+    <div class="demo" id="demo">
+      <div class="src" id="demoSrc"></div>
+      <div class="zh" id="demoZh"></div>
+      <div class="py" id="demoPy"></div>
+      <div class="tr" id="demoTr"></div>
+      <div class="bar">
+        <button class="btn pri sm" id="demoPlay">▶ <span data-i="listen"></span></button>
+        <span class="turn" id="demoTurn"></span>
+      </div>
+      <div class="goal"><span data-i="goal_today"></span>　<b id="goalN">0</b> / <span id="goalT">20</span> <span data-i="sentences"></span>
+        <div class="meter"><i id="goalBar"></i></div></div>
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <h3 data-i="how_title"></h3>
+    <div class="st"><b>1</b><div><span data-i="how1t"></span><small data-i="how1"></small></div></div>
+    <div class="st"><b>2</b><div><span data-i="how2t"></span><small data-i="how2"></small></div></div>
+    <div class="st"><b>3</b><div><span data-i="how3t"></span><small data-i="how3"></small></div></div>
+    <button class="btn sm" id="howOk" data-i="got_it"></button>
+  </section>
+
+  <section id="lessons">
+    <div class="filters">
+      <div class="row"><div class="chips" id="fCat"></div></div>
+      <div class="row"><div class="chips" id="fLv"></div><input class="search" id="q" type="search" data-i-ph="search"></div>
+    </div>
+    <div id="mine"></div>
+    <div id="list"></div>
+  </section>
+</main>
+
+<footer id="ftr"></footer>
+<script src="js/vendor/pinyin-pro.js"></script>
+<script src="js/common.js"></script>
+<script src="js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的收藏｜中文跟讀 Chinese Shadowing</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="hdr"></header>
+<main class="wrap">
+  <h1 style="margin:22px 0 4px" data-i="stars_title"></h1>
+  <p class="muted" style="margin-top:0" data-i="stars_p"></p>
+  <div class="tabs" id="tabs">
+    <button class="chip on" data-tab="words"><span data-i="words"></span> <span id="nW"></span></button>
+    <button class="chip" data-tab="sents"><span data-i="sents"></span> <span id="nS"></span></button>
+  </div>
+
+  <section id="tWords">
+    <div class="row2" style="justify-content:flex-start;margin-bottom:12px">
+      <button class="btn pri" id="revBtn" data-i="review"></button>
+      <button class="btn" id="csvBtn" data-i="export_csv"></button>
+    </div>
+    <div class="flash hidden" id="flash">
+      <div class="muted" id="fProg"></div>
+      <div class="hw" id="fHw"></div>
+      <div class="ans hidden" id="fAns"><div class="py" id="fPy"></div><div id="fDf"></div><div class="muted" id="fEx" style="margin-top:8px"></div></div>
+      <div class="acts" id="fActs1"><button class="btn" id="fSay" data-i="listen"></button><button class="btn pri" id="fShow" data-i="show_ans"></button></div>
+      <div class="acts hidden" id="fActs2"><button class="btn" id="fNo" data-i="not_yet"></button><button class="btn pri" id="fYes" data-i="know"></button></div>
+      <div class="acts"><button class="btn sm" id="fEnd" data-i="end_review"></button></div>
+    </div>
+    <div class="wlist" id="wlist"></div>
+  </section>
+
+  <section id="tSents" class="hidden">
+    <div class="wlist" id="slist"></div>
+  </section>
+</main>
+<footer id="ftr"></footer>
+<script src="js/vendor/pinyin-pro.js"></script>
+<script src="js/common.js"></script>
+<script src="js/stars.js"></script>
+</body>
+</html>
